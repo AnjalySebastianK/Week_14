@@ -7,7 +7,7 @@
 - **L2 ↔ L3 glue:** **ARP** (IPv4) and **NDP** (IPv6) resolve L3 → L2 next-hop addresses.
 
 ```
-App
+Application
 Transport (TCP/UDP) 
 Network (IPv4/IPv6, routing, ICMP) 
 Data Link (Ethernet, 802.1Q VLANs, MAC)
