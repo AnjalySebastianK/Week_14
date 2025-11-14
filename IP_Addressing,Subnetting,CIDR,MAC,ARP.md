@@ -1,13 +1,5 @@
 # IP Addressing, Subnetting, CIDR, MAC Addresses, and ARP
 
-
-> **Scope**  
-> a) IPv4 & IPv6 addressing schemes, subnetting, and CIDR notation  
-> b) MAC addresses, ARP, and MAC address spoofing (with a defensive focus)  
-> c) Practical commands, examples, and quick-reference tables
-
----
-
 ## 1) Networking Layers at a Glance (OSI vs TCP/IP)
 
 - **Layer 3 (Network):** IP (IPv4/IPv6), routing, subnets, CIDR. *Logical addressing.*  
